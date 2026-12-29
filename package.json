@@ -1,0 +1,19 @@
+{
+  "name": "adventure-land",
+  "type": "module",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+
+  "scripts": {
+    "build": "esbuild src/main.js --bundle --format=iife --platform=browser --target=es2022 --outfile=dist/main.js",
+    "sync": "npm run build && node --env-file=.env scripts/sync.mjs"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "esbuild": "^0.28.2",
+    "typescript": "^7.1.2"
+  }
+}
